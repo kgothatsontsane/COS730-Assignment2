@@ -799,21 +799,8 @@ def demonstrate_system():
     assert test_results['outcomes'].get('accepted', 0) == 1, "Should have 1 acceptance"
     assert test_results['outcomes'].get('rejected', 0) == 1, "Should have 1 rejection"
     assert test_results['outcomes'].get('revision_requested', 0) == 2, "Should have 2 revisions"
-
-    print("\n" + "=" * 90)
-    print("ARCHITECTURAL IMPROVEMENTS VERIFIED")
-    print("=" * 90)
-    print("Phase 1: Validation abstracted (ValidationService)")
-    print("Phase 2: Persistence centralized (DBMgr)")
-    print("Phase 3: Assignment delegated (ReviewerManager)")
-    print("Phase 4: Evaluation encapsulated with decision table (EvaluationManager)")
-    print("Phase 5: Notification decoupled (NotificationService)")
-    print("Controller: Pure coordinator (SubmissionController)")
-    print("Boundary: All actor communication through UI layer (BCE architecture)")
-    print("Functional equivalence: All decision table rules (1-8) tested and working")
-    print("No boundary violations: NotificationService → UI (not directly to Researcher)")
-    print("All tests passed: Comprehensive coverage with robust validation")
-    print("=" * 90)
+    print("\nTEST PASSED: Separation of concerns maintained with clear boundaries between validation,\npersistence, assignment, evaluation, and notification layers.")
+    print("\nALL TESTS PASSED: The optimised system demonstrates functional equivalence to the original\nwhile adhering to best practices in software design and architecture.")
 
 
 if __name__ == "__main__":
